@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use this software or the associated algorithms, please cite the arXiv preprint below.
+title: "Polynomial-time Solver of Tridiagonal QUBO, QUDO and Tensor QUDO Problems with Tensor Networks"
+type: software
+authors:
+  - family-names: Mata Ali
+    given-names: Alejandro
+    email: alejandro.mata.ali@gmail.com
+  - family-names: Perez Delgado
+    given-names: Iñigo
+  - family-names: Ristol Roura
+    given-names: Marina
+  - family-names: Moreno Fdez. de Leceta
+    given-names: Aitor
+license: MIT
+repository-code: "https://github.com/DOKOS-TAYOS/Lineal_chain_QUBO_QUDO_TensorQUDO_Solver_with_Tensor_Networks"
+url: "https://github.com/DOKOS-TAYOS/Lineal_chain_QUBO_QUDO_TensorQUDO_Solver_with_Tensor_Networks"
+abstract: >-
+  Implementation of quantum-inspired tensor network algorithms that solve
+  tridiagonal QUBO, QUDO, and Tensor QUDO problems with nearest-neighbor
+  interactions on a 1D chain in polynomial time.
+keywords:
+  - tensor networks
+  - QUBO
+  - QUDO
+  - combinatorial optimization
+  - quantum-inspired
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Mata Ali
+      given-names: Alejandro
+    - family-names: Perez Delgado
+      given-names: Iñigo
+    - family-names: Ristol Roura
+      given-names: Marina
+    - family-names: Moreno Fdez. de Leceta
+      given-names: Aitor
+  title: "Polynomial-time Solver of Tridiagonal QUBO, QUDO and Tensor QUDO Problems with Tensor Networks"
+  year: 2023
+  month: 9
+  identifiers:
+    - type: arxiv
+      value: "2309.10509"
+  url: "https://arxiv.org/abs/2309.10509"
+  journal: "arXiv preprint arXiv:2309.10509"

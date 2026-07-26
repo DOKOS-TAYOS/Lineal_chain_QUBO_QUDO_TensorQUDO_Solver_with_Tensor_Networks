@@ -1,0 +1,26 @@
+Lineal_chain_QUBO_QUDO_TensorQUDO_Solver_with_Tensor_Networks
+Copyright (c) 2025 Alejandro Mata Ali
+
+Software license
+----------------
+The source code, notebook, and Streamlit app in this repository are licensed
+under the MIT License. See the LICENSE file.
+
+Manuscript / PDF carve-out
+--------------------------
+The PDF manuscript
+`Polynomial_time_Solver_of_Tridiagonal_QUBO__QUDO_and_Tensor_QUDO_problems_with_Tensor_Networks.pdf`
+is NOT licensed under the MIT License. It remains under the authors' copyright
+and any applicable arXiv / publisher terms for the preprint
+arXiv:2309.10509 (https://arxiv.org/abs/2309.10509).
+
+Third-party software
+--------------------
+Runtime Python dependencies are installed separately (pip) and are not vendored
+into this repository. Their licenses are summarized in THIRD_PARTY_LICENSES.md
+and remain under their own upstream terms.
+
+Disclaimer
+----------
+This NOTICE is for attribution and convenience only. It does not modify the
+MIT License of the software or the licenses of listed dependencies.

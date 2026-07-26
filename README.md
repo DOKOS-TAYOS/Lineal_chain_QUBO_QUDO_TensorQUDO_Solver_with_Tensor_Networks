@@ -102,3 +102,13 @@ If you use this code, please cite:
 ## 🧩 Acknowledgments
 
 This research was supported by the **Q4Real project (Quantum Computing for Real Industries)** under HAZITEK 2022, grant number ZE-2022/00033.
+
+---
+
+## License
+
+Software in this repository (source code, notebook, and Streamlit app) is licensed under the [MIT License](LICENSE).
+
+The PDF manuscript `Polynomial_time_Solver_of_Tridiagonal_QUBO__QUDO_and_Tensor_QUDO_problems_with_Tensor_Networks.pdf` is **not** under the MIT License; it remains under the authors’ copyright and applicable arXiv/publisher terms for [arXiv:2309.10509](https://arxiv.org/abs/2309.10509). See [NOTICE](NOTICE).
+
+Third-party dependency licenses: [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md). Citation metadata: [CITATION.cff](CITATION.cff).
