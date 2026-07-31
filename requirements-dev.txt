@@ -1,0 +1,4 @@
+-r module_qudo/requirements.txt
+
+pytest>=9.1,<10
+ruff>=0.16,<0.17

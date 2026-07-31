@@ -1,0 +1,19 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/module_qudo"
+    schedule:
+      interval: "weekly"
+      day: "thursday"
+      time: "02:45"
+      timezone: "Europe/Madrid"
+    open-pull-requests-limit: 3
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "thursday"
+      time: "02:45"
+      timezone: "Europe/Madrid"
+    open-pull-requests-limit: 3
