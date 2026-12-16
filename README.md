@@ -39,31 +39,113 @@ An interactive version is available in the webpage https://lineal-chain-qubo-qud
 
 ---
 
-## 🔧 Dependencies
+## Installation and first use
 
-This notebook was developed using:
+This repository is frozen during manuscript review; see [maintenance](MAINTENANCE.md).
+The following procedures clarify the existing implementation without changing
+the algorithm, dependencies, notebooks or historical results.
 
-* Python 3.9+
-* NumPy
-* Decimal (for high-precision arithmetic)
-* Matplotlib (optional, for plotting)
-* tqdm
-* ORTOOLS
-* dimod
+[Install the application](#install-the-application) · [Local demo](#local-demo) · [Research notebook](#research-notebook) · [Readiness checks](#readiness-checks).
 
-Install dependencies via:
+### Install the application
 
-```bash
-pip install numpy matplotlib tqdm dimod ortools
+Use Git and Python 3.12 (the existing CI matrix version). Start from a parent
+directory for a fresh checkout. The application's dependency declaration is
+`module_qudo/requirements.txt`; do not replace it with an older list or upgrade the repository
+as part of reproduction.
+
+Windows PowerShell:
+
+```powershell
+git clone https://github.com/DOKOS-TAYOS/Lineal_chain_QUBO_QUDO_TensorQUDO_Solver_with_Tensor_Networks.git
+cd Lineal_chain_QUBO_QUDO_TensorQUDO_Solver_with_Tensor_Networks
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r module_qudo/requirements.txt
+.\.venv\Scripts\python.exe -m pip check
 ```
 
----
+Linux/Bash:
 
-## 🚀 How to Run
+```bash
+git clone https://github.com/DOKOS-TAYOS/Lineal_chain_QUBO_QUDO_TensorQUDO_Solver_with_Tensor_Networks.git
+cd Lineal_chain_QUBO_QUDO_TensorQUDO_Solver_with_Tensor_Networks
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r module_qudo/requirements.txt
+.venv/bin/python -m pip check
+```
 
-1. Open the `Tensor_QUDO_Solver_tensor_networks.ipynb` notebook.
-2. Run all cells to load and initialize the solver.
-3. Modify the problem instance in the cell titled `# Experiments` to define your own QUBO, QUDO, or Tensor QUDO problem.
+Stop if installation or dependency checks fail. The following instructions
+assume the checkout root. The application imports pandas as well; check the resolved dependencies if the import fails. Do not edit the frozen manifest to make this example pass.
+The linked hosted demo has not been independently checked for availability.
+
+### Local demo
+
+With the application environment installed, launch Streamlit from the root:
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run module_qudo/app.py --server.address 127.0.0.1
+```
+
+```bash
+.venv/bin/python -m streamlit run module_qudo/app.py --server.address 127.0.0.1
+```
+
+Open the local address printed by Streamlit (normally http://localhost:8501).
+Choose the QUBO case with three variables and binary dimension. Use Generate Random Instance and then Solve. Inspect the objective value, computation time and solution table; use the existing export control if needed. The generated inputs are synthetic and the result depends on the generated instance and solver settings.
+Do not treat this demonstration as proof of the paper's scaling results.
+Stop the server with Ctrl+C.
+
+### Research notebook
+
+The notebook and the application are distinct entry points. From the
+checkout root, prepare a separate notebook environment; it need not share
+the application's dependencies. The original notebook uses NumPy, Decimal (standard library), Matplotlib, tqdm, OR-Tools and dimod.
+These are candidate reproduction commands, not a fully locked historical
+environment.
+
+Windows PowerShell:
+
+```powershell
+py -3.12 -m venv .venv-notebook
+.\.venv-notebook\Scripts\python.exe -m pip install numpy matplotlib tqdm dimod ortools notebook
+.\.venv-notebook\Scripts\python.exe -m pip check
+.\.venv-notebook\Scripts\python.exe -m notebook Tensor_QUDO_Solver_tensor_networks.ipynb
+```
+
+Linux/Bash:
+
+```bash
+python3.12 -m venv .venv-notebook
+.venv-notebook/bin/python -m pip install numpy matplotlib tqdm dimod ortools notebook
+.venv-notebook/bin/python -m pip check
+.venv-notebook/bin/python -m notebook Tensor_QUDO_Solver_tensor_networks.ipynb
+```
+
+Select the notebook environment's kernel and review the cells in order.
+Start with a small example rather than a full benchmark. Preserve the
+versioned notebooks, figures and results; save any new measurements in a
+separate copy and fresh output location. Record the source revision, resolved
+versions, inputs, parameters and seeds. Stop Jupyter with Ctrl+C.
+
+### Readiness checks
+
+For developers, install the existing development requirements into the
+application environment and run the repository's tests:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+```bash
+.venv/bin/python -m pip install -r requirements-dev.txt
+.venv/bin/python -m pytest -q
+```
+
+The instructions were checked against paths, dependency declarations, app
+controls and CI configuration. A fresh installation, interactive test and
+full notebook reproduction have not been independently executed for this
+documentation change.
 
 ---
 
